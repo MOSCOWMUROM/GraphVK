@@ -89,3 +89,5 @@
 - Betweenness идентифицирует узлы-мосты между сообществами
 - Closeness показывает узлы с минимальной средней дистанцией до других
 - Eigenvector выделяет узлы, связанные с влиятельными соседями
+
+https://colab.research.google.com/drive/1XMZpmDCFtzYctbnIyFuIrzI52M1qPs4j#scrollTo=lqD44bkO2nWu
